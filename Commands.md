@@ -11,8 +11,7 @@
 
 # Games
 
-    $csgo [MySteamID] - Get csgo stats for a user given by STEAMID64.
-    $csgofloat [inspect Url] - Get informations about a skin or a weapon.
+ 
     $lolcprot - Display the current champion rotation in EU West.
     $loltopfive [SummonerID] - Display the top 5 played champions of a summoner, based on the SummonerID. You can find your SummonerID at http://www.lolking.net/
 
@@ -24,7 +23,7 @@
     $uptime - Get bot uptime.
     $userinfo - Get your user info.
 
-# Music
+# Music (WIP)
 
     $deletetrack [PositionNumberInQueue] - Delete a song from the queue, if you want know your current queue, just type $queue and you will get the # songs.
     $joinchannel - Make the bot join in a voice channel, you must be in a voice channel.
@@ -39,7 +38,7 @@
     $volume [Number] - Set bot volume in the voice channel, you must type a number between 0-200.
     $ytsearch [SongName] hit enter then type a number - Search for a song on youtube, then type a number between 1-20 (or less).
 
-# Random stuff
+# Random stuff (WIP)
 
     $distance [latitude1] [longitude1] [latitude2] [longitude2] - Get the distance between the sets of coordinates
     $dogs - Find some cute dog pictures.
